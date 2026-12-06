@@ -27,7 +27,7 @@ Pursuing end-to-end full stack web development training covering modern JavaScri
 
 **B.Tech — Computer Science and Engineering**
 
-Malla Reddy Engineering College · 3rd Year, 1st Semester · Expected Graduation: 2028 · CGPA: 8.42/10
+Malla Reddy Engineering College · 3rd Year, 2nd Semester · Expected Graduation: 2028 · CGPA: 8.42/10
 
 ## Customizing this portfolio
 
