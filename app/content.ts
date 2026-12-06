@@ -46,14 +46,26 @@ export const projects: readonly ProjectItem[] = [
     description:
       'A full stack app that asks interview questions and gives instant AI feedback on each answer, including English corrections. React frontend on Vercel, Node.js and Express backend on Render, powered by the Gemini API.',
     stack: ['React', 'Node.js', 'Express.js', 'Gemini API'],
-    highlights: ['Live on the web', 'Secure API key on server', 'REST API with JSON'],
+    highlights: [
+      'Live on the web',
+      'Secure API key on server',
+      'REST API with JSON',
+    ],
     image: '/projects/prepmate.png',
     imagePosition: 'center top',
     year: '2026',
     status: 'Live',
     links: [
-      { label: 'Live Demo', href: 'https://prepmate-yjhw.vercel.app', type: 'live' },
-      { label: 'GitHub', href: 'https://github.com/hrushi1120/prepmate', type: 'code' },
+      {
+        label: 'Live Demo',
+        href: 'https://prepmate-yjhw.vercel.app',
+        type: 'live',
+      },
+      {
+        label: 'GitHub',
+        href: 'https://github.com/hrushi1120/prepmate',
+        type: 'code',
+      },
     ],
   },
   {
@@ -63,7 +75,11 @@ export const projects: readonly ProjectItem[] = [
     description:
       'A responsive, data-driven portfolio website built to showcase my Computer Science academics, MERN Full Stack training, and technical toolkit.',
     stack: ['Next.js', 'React', 'TypeScript', 'CSS'],
-    highlights: ['Responsive layout', 'Data-driven content', 'Clean editorial UI'],
+    highlights: [
+      'Responsive layout',
+      'Data-driven content',
+      'Clean editorial UI',
+    ],
     image: '/og.png',
     imagePosition: 'center center',
     year: '2026',

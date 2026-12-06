@@ -27,10 +27,26 @@ import {
 import { siteUrl } from './site-config';
 
 const focusAreas = [
-  { icon: Layout, label: 'Frontend interfaces', detail: 'HTML, CSS, JavaScript, React components' },
-  { icon: Server, label: 'Backend services', detail: 'Node.js, Express.js, REST API routing' },
-  { icon: Terminal, label: 'Programming logic', detail: 'Python, JavaScript, clean problem solving' },
-  { icon: Database, label: 'SQL databases', detail: 'Relational schemas, structured queries' },
+  {
+    icon: Layout,
+    label: 'Frontend interfaces',
+    detail: 'HTML, CSS, JavaScript, React components',
+  },
+  {
+    icon: Server,
+    label: 'Backend services',
+    detail: 'Node.js, Express.js, REST API routing',
+  },
+  {
+    icon: Terminal,
+    label: 'Programming logic',
+    detail: 'Python, JavaScript, clean problem solving',
+  },
+  {
+    icon: Database,
+    label: 'SQL databases',
+    detail: 'Relational schemas, structured queries',
+  },
 ];
 
 const heroTechnologies = [
@@ -42,7 +58,13 @@ const heroTechnologies = [
   { name: 'SQL', icon: '/skills/sql.svg' },
 ];
 
-function ProjectCard({ project, index }: { project: ProjectItem; index: number }) {
+function ProjectCard({
+  project,
+  index,
+}: {
+  project: ProjectItem;
+  index: number;
+}) {
   return (
     <article className="project-showcase">
       <div className="project-media">
@@ -76,7 +98,12 @@ function ProjectCard({ project, index }: { project: ProjectItem; index: number }
         {project.links.length > 0 && (
           <div className="project-actions">
             {project.links.map((link) => (
-              <a href={link.href} target="_blank" rel="noreferrer" key={link.href}>
+              <a
+                href={link.href}
+                target="_blank"
+                rel="noreferrer"
+                key={link.href}
+              >
                 {link.type === 'code' ? (
                   <Code2 size={15} aria-hidden="true" />
                 ) : (
@@ -101,9 +128,23 @@ const structuredProfile = {
   telephone: profile.phone,
   jobTitle: profile.role,
   description: `Third-year Computer Science and Engineering undergraduate at ${education.school} pursuing MERN Full Stack training through ${training.program}.`,
-  address: { '@type': 'PostalAddress', addressLocality: 'Hyderabad', addressCountry: 'IN' },
+  address: {
+    '@type': 'PostalAddress',
+    addressLocality: 'Hyderabad',
+    addressCountry: 'IN',
+  },
   sameAs: [profile.github, profile.linkedin].filter(Boolean),
-  knowsAbout: ['Python', 'JavaScript', 'HTML', 'CSS', 'React', 'Node.js', 'Express.js', 'SQL', 'MERN Full Stack'],
+  knowsAbout: [
+    'Python',
+    'JavaScript',
+    'HTML',
+    'CSS',
+    'React',
+    'Node.js',
+    'Express.js',
+    'SQL',
+    'MERN Full Stack',
+  ],
 };
 
 export default function Home() {
@@ -118,7 +159,11 @@ export default function Home() {
       />
       <header className="site-shell" id="top">
         <nav className="topbar" aria-label="Primary navigation">
-          <a className="wordmark" href="#top" aria-label={`${profile.name} home`}>
+          <a
+            className="wordmark"
+            href="#top"
+            aria-label={`${profile.name} home`}
+          >
             {profile.initials}
             <span className="wordmark-dot">.</span>
           </a>
@@ -147,15 +192,19 @@ export default function Home() {
               Computer Science Undergraduate · Full Stack Web Development
             </p>
             <p className="hero-intro">
-              Third-year Computer Science and Engineering undergraduate at Malla Reddy
-              Engineering College with a CGPA of 8.42/10, building web applications
-              and full stack engineering skills through MERN training at NxtWave.
+              Third-year Computer Science and Engineering undergraduate at Malla
+              Reddy Engineering College with a CGPA of 8.42/10, building web
+              applications and full stack engineering skills through MERN
+              training at NxtWave.
             </p>
             <div className="hero-actions">
               <a className="button button-dark" href="#work">
                 Explore projects <ArrowDownRight aria-hidden="true" size={18} />
               </a>
-              <a className="button button-light" href={`mailto:${profile.email}`}>
+              <a
+                className="button button-light"
+                href={`mailto:${profile.email}`}
+              >
                 Get in touch
               </a>
             </div>
@@ -184,7 +233,12 @@ export default function Home() {
               <div className="hero-tech-icons">
                 {heroTechnologies.map((technology) => (
                   <span className="hero-tech-icon" key={technology.name}>
-                    <Image src={technology.icon} alt="" width={25} height={25} />
+                    <Image
+                      src={technology.icon}
+                      alt=""
+                      width={25}
+                      height={25}
+                    />
                   </span>
                 ))}
               </div>
@@ -199,13 +253,17 @@ export default function Home() {
                 <span>SQL Databases</span>
               </div>
               <p className="panel-location">
-                <MapPin size={15} aria-hidden="true" /> MREC · {profile.location}
+                <MapPin size={15} aria-hidden="true" /> MREC ·{' '}
+                {profile.location}
               </p>
             </div>
           </aside>
         </section>
 
-        <div className="hero-footer" aria-label="Academic and training highlights">
+        <div
+          className="hero-footer"
+          aria-label="Academic and training highlights"
+        >
           <p>
             <strong>8.42</strong> CGPA / 10 at MREC
           </p>
@@ -220,9 +278,10 @@ export default function Home() {
 
       <div className="ticker" aria-hidden="true">
         <div>
-          PYTHON &amp; JAVASCRIPT <span>✦</span> HTML, CSS &amp; REACT <span>✦</span> NODE.JS &amp;
-          EXPRESS.JS <span>✦</span> SQL DATABASES <span>✦</span> MERN FULL STACK <span>✦</span>{' '}
-          COMPUTER SCIENCE <span>✦</span>
+          PYTHON &amp; JAVASCRIPT <span>✦</span> HTML, CSS &amp; REACT{' '}
+          <span>✦</span> NODE.JS &amp; EXPRESS.JS <span>✦</span> SQL DATABASES{' '}
+          <span>✦</span> MERN FULL STACK <span>✦</span> COMPUTER SCIENCE{' '}
+          <span>✦</span>
         </div>
       </div>
 
@@ -239,9 +298,10 @@ export default function Home() {
               Built step by step.
             </h2>
             <p className="about-lead">
-              I am a third-year Computer Science and Engineering undergraduate at
-              Malla Reddy Engineering College with an 8.42/10 CGPA, focused on
-              writing clean code across frontend, backend, and database layers.
+              I am a third-year Computer Science and Engineering undergraduate
+              at Malla Reddy Engineering College with an 8.42/10 CGPA, focused
+              on writing clean code across frontend, backend, and database
+              layers.
             </p>
             <p className="about-copy">
               Through MERN Full Stack training at NxtWave and my undergraduate
@@ -282,15 +342,25 @@ export default function Home() {
                 Node.js, Express.js, Python, and SQL.
               </p>
               {profile.github && (
-                <a className="text-link" href={profile.github} target="_blank" rel="noreferrer">
-                  View all repositories <ArrowUpRight size={16} aria-hidden="true" />
+                <a
+                  className="text-link"
+                  href={profile.github}
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  View all repositories{' '}
+                  <ArrowUpRight size={16} aria-hidden="true" />
                 </a>
               )}
             </div>
           </div>
           <div className="projects-bento">
             {projects.map((project, index) => (
-              <ProjectCard project={project} index={index} key={project.title} />
+              <ProjectCard
+                project={project}
+                index={index}
+                key={project.title}
+              />
             ))}
           </div>
         </div>
